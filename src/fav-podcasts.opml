@@ -72,5 +72,6 @@ Python, developer, and data science space." type="rss" htmlUrl="https://pythonby
         <outline xmlUrl="https://gotime.fm/rss" description="Go time podcast" type="rss" htmlUrl="https://rustacean-station.org" title="Go time podcast" text="Go time podcast"/>
         <outline xmlUrl="https://feeds.megaphone.fm/vikasietotila" description="Vikasietotila" type="rss" htmlUrl="https://feeds.megaphone.fm/vikasietotila" title="Vikasietotila podcast" text="Vikasietotila podcast"/>
         <outline xmlUrl="https://api.riverside.fm/hosting/byhwxe8J.rss" description="Netstack.fm - rust" type="rss" htmlUrl="https://api.riverside.fm/hosting/byhwxe8J.rss" title="netstack.fm podcast" text="netstack.fm podcast"/>
+        <outline xmlUrl="https://feeds.captivate.fm/thebootloader/" description="The bootloader podcast" type="rss" htmlUrl="https://feeds.captivate.fm/thebootloader/" title="the bootloader" text="the bootloader podcast"/>
     </body>
 </opml>
